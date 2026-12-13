@@ -7,7 +7,7 @@ Google Sheet.
 
 ## Aperçu
 
-![Workflow n8n](images/Screenshot_workflow_altern.png)
+![Workflow n8n](image/Screenshot_workflow_altern.png)
 
 ## Fonctionnement
 
