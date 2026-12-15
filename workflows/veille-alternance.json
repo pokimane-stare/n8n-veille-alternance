@@ -311,19 +311,19 @@
             {
               "id": "1047ee92-c29d-4a97-ab26-471415f3fead",
               "name": "titre",
-              "value": "={{ $('Limit').item.json.offer.title }}",
+              "value": "={{ $('Split Out').item.json.offer.title }}",
               "type": "string"
             },
             {
               "id": "ecc7aa9e-b439-4194-927a-93e3665a5d18",
               "name": "lien",
-              "value": "={{ $('Limit').item.json.apply.url }}",
+              "value": "={{ $('Split Out').item.json.apply.url }}",
               "type": "string"
             },
             {
               "id": "b3c6b765-c7f9-4a07-b952-715131fcf1ce",
               "name": "entreprise ",
-              "value": "={{ $('Limit').item.json.workplace.name }}",
+              "value": "={{ $('Split Out').item.json.workplace.legal_name }}",
               "type": "string"
             },
             {
@@ -370,9 +370,9 @@
             {
               "id": "1d5e5d5d-db61-40f3-a944-587dfa8154a6",
               "leftValue": "={{ $json.output.score }}",
-              "rightValue": "0",
+              "rightValue": 0,
               "operator": {
-                "type": "string",
+                "type": "number",
                 "operation": "notEquals"
               }
             }
@@ -522,7 +522,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "4ef22a73-9734-4161-8049-555656620091",
+  "versionId": "58af98e2-0af4-4f1e-8f70-bb30d8e86db5",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "32ec8aa2e2e778bc331d8032cff838e28f463368858f7386e5770fdc67d21440"
